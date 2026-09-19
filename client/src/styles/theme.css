@@ -1,0 +1,105 @@
+/* ── CSS Custom Properties (Design Tokens) ─────────────────────────────────── */
+
+:root,
+[data-theme="light"] {
+  /* Backgrounds */
+  --bg-base: #f8f9fa;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #f1f3f5;
+  --bg-border: #dee2e6;
+
+  /* Text */
+  --text-primary: #1a1a2e;
+  --text-secondary: #495057;
+  --text-muted: #868e96;
+  --text-inverse: #ffffff;
+
+  /* Accent (Indigo) */
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-light: #eef2ff;
+  --accent-text: #4f46e5;
+
+  /* Status */
+  --success: #2f9e44;
+  --error: #e03131;
+  --warning: #f08c00;
+
+  /* Chat bubbles */
+  --bubble-user-bg: #4f46e5;
+  --bubble-user-text: #ffffff;
+  --bubble-ai-bg: #f1f3f5;
+  --bubble-ai-text: #1a1a2e;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  /* Nav */
+  --nav-bg: #ffffff;
+  --nav-border: #dee2e6;
+}
+
+[data-theme="dark"] {
+  /* Backgrounds */
+  --bg-base: #0f0f1a;
+  --bg-surface: #1a1a2e;
+  --bg-surface-alt: #16213e;
+  --bg-border: #2a2a4a;
+
+  /* Text */
+  --text-primary: #e8e8f0;
+  --text-secondary: #a0a0c0;
+  --text-muted: #6060a0;
+  --text-inverse: #0f0f1a;
+
+  /* Accent */
+  --accent: #6366f1;
+  --accent-hover: #818cf8;
+  --accent-light: #1e1b4b;
+  --accent-text: #a5b4fc;
+
+  /* Status */
+  --success: #51cf66;
+  --error: #ff6b6b;
+  --warning: #fcc419;
+
+  /* Chat bubbles */
+  --bubble-user-bg: #6366f1;
+  --bubble-user-text: #ffffff;
+  --bubble-ai-bg: #1e1e35;
+  --bubble-ai-text: #e8e8f0;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+
+  /* Nav */
+  --nav-bg: #1a1a2e;
+  --nav-border: #2a2a4a;
+}
+
+/* ── Font Size Scales ──────────────────────────────────────────────────────── */
+[data-font-size="small"] {
+  --fs-base: 13px;
+  --fs-sm: 11px;
+  --fs-md: 13px;
+  --fs-lg: 16px;
+  --fs-xl: 20px;
+}
+
+[data-font-size="medium"] {
+  --fs-base: 15px;
+  --fs-sm: 12px;
+  --fs-md: 15px;
+  --fs-lg: 18px;
+  --fs-xl: 24px;
+}
+
+[data-font-size="large"] {
+  --fs-base: 17px;
+  --fs-sm: 14px;
+  --fs-md: 17px;
+  --fs-lg: 21px;
+  --fs-xl: 28px;
+}
